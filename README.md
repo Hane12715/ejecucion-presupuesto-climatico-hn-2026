@@ -28,7 +28,7 @@ Los filtros de la parte superior (institución, fuente, sector, objetivo) actual
 3. Dos instituciones (Secretaría de Infraestructura y Transporte y ENEE) concentran el **89%** del presupuesto vigente.
 4. El gasto se concentra en bienes capitalizables (obras) y servicios no personales; por sector, en energía y gestión de riesgo.
 
-El detalle está en el [informe ejecutivo](docs/informe_ejecutivo.pdf).
+El detalle está en el [informe ejecutivo]
 
 ## Cómo replicar el estudio
 
@@ -62,7 +62,7 @@ El detalle está en el [informe ejecutivo](docs/informe_ejecutivo.pdf).
 
 En el dataset limpio, una línea de gasto puede aparecer en varias filas si tiene más de una etiqueta climática. Los montos ya están **divididos entre el número de etiquetas** (`n_etiquetas`), así que se pueden sumar directamente sin doble conteo. Para contar líneas de gasto use `id_linea` único (no el número de filas), y calcule el % de ejecución como suma/suma, no como promedio de `pct_ejecucion`.
 
-Detalles en la [ficha metodológica](docs/ficha_metodologica.md).
+Detalles en la [ficha metodológica]
 
 ## Fuente de datos
 
